@@ -1,4 +1,3 @@
-import Image from "next/image";
 import {
   FiArrowDown,
   FiArrowUpRight,
@@ -10,6 +9,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { EmailDropdown } from "@/components/EmailDropdown";
 import { FlagshipCard } from "@/components/FlagshipCard";
 import { AcademicSection } from "@/components/AcademicSection";
+import { ProfileAvatar } from "@/components/ProfileAvatar";
 import { coreStack, profile, timeline } from "@/data/portfolio";
 import {
   academicProjects,
@@ -187,14 +187,7 @@ export default function Home() {
         <section id="about" className="scroll-mt-24 grid grid-cols-1 md:grid-cols-12 gap-10 pt-4 border-t border-border">
           <div className="md:col-span-5 space-y-5">
             <div className="flex items-center gap-4">
-              <div className="relative w-16 h-16 rounded-full overflow-hidden border border-border shrink-0">
-                <Image
-                  src="/profile-pic.jpeg"
-                  alt="O'Neil Obidiaso"
-                  fill
-                  className="object-cover"
-                />
-              </div>
+              <ProfileAvatar />
               <div>
                 <h2 className="text-xl font-bold tracking-tight text-foreground">
                   About
