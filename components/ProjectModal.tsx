@@ -22,13 +22,20 @@ export function ProjectModal({ project, isOpen, onOpenChange }: ProjectModalProp
       <Dialog.Root open={isOpen} onOpenChange={onOpenChange}>
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 bg-background/80 backdrop-blur-sm z-50 transition-opacity" />
-        <Dialog.Content className="fixed left-[50%] top-[50%] z-50 w-full max-w-4xl translate-x-[-50%] translate-y-[-50%] gap-4 border-2 border-border bg-background p-6 shadow-lg sm:rounded-lg md:w-full h-[90vh] md:h-[85vh] overflow-hidden flex flex-col">
+        <Dialog.Content className="fixed left-[50%] top-[50%] z-50 w-full max-w-3xl translate-x-[-50%] translate-y-[-50%] gap-4 border border-border bg-background p-6 shadow-xl rounded-xl md:w-full h-[90vh] md:h-[85vh] overflow-hidden flex flex-col">
           
           <div className="flex justify-between items-start mb-6 shrink-0">
             <div className="grow">
-              <Dialog.Title className="text-2xl md:text-3xl font-extrabold tracking-tight">{project.name}</Dialog.Title>
+              <div className="flex items-center gap-2.5 flex-wrap">
+                <Dialog.Title className="text-2xl md:text-3xl font-bold tracking-tight">{project.name}</Dialog.Title>
+                {project.status && (
+                  <span className="text-xs font-mono px-2.5 py-0.5 rounded-full bg-muted text-muted-foreground border border-border">
+                    {project.status}
+                  </span>
+                )}
+              </div>
               <Dialog.Description className="text-muted-foreground mt-1 mb-4 text-sm md:text-base">
-                Deep dive into the architecture, challenges, and details.
+                {project.tagline || "Project overview, features, and technical details."}
               </Dialog.Description>
               
               <div className="flex flex-wrap items-center gap-3">

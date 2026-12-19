@@ -1,27 +1,28 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
+
 :root {
-  --background: #f1f5f9;
+  --background: #fafafa;
   --foreground: #0f172a;
-  --muted: #e2e8f0;
-  --muted-foreground: #64748b;
-  --border: #cbd5e1;
-  --accent: #4f46e5;
+  --muted: #f1f5f9;
+  --muted-foreground: #475569;
+  --border: #e2e8f0;
+  --accent: #2563eb;
   --accent-foreground: #ffffff;
   --card: #ffffff;
   --card-hover: #f8fafc;
 }
 
 .dark {
-  --background: #0f172a;
-  --foreground: #f8fafc;
-  --muted: #1e293b;
-  --muted-foreground: #94a3b8;
-  --border: #1e293b;
+  --background: #09090b;
+  --foreground: #fafafa;
+  --muted: #18181b;
+  --muted-foreground: #a1a1aa;
+  --border: #27272a;
   --accent: #3b82f6;
   --accent-foreground: #ffffff;
-  --card: #1e293b;
-  --card-hover: #334155;
+  --card: #111114;
+  --card-hover: #18181b;
 }
 
 @theme inline {
@@ -35,38 +36,29 @@
   --color-card: var(--card);
   --color-card-hover: var(--card-hover);
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  
-  --animate-float: float 8s ease-in-out infinite;
-  
-  @keyframes float {
-    0%, 100% {
-      transform: translateY(0) rotate(var(--tw-rotate, 0deg));
-    }
-    50% {
-      transform: translateY(-15px) rotate(calc(var(--tw-rotate, 0deg) + 5deg));
-    }
-  }
+  --font-display: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
 @layer base {
   * {
     border-color: var(--border);
   }
+
   body {
     background-color: var(--background);
     color: var(--foreground);
     font-feature-settings: "rlig" 1, "calt" 1;
   }
-  
-  /* Focus styles for keyboard navigation */
-  a:focus-visible, button:focus-visible {
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
     outline: none;
     box-shadow: 0 0 0 2px var(--background), 0 0 0 4px var(--accent);
   }
-  
-  /* Prevent typographic widows on headings */
-  h1, h2, h3, h4, h5, h6 {
-    text-wrap: balance;
-  }
 }
-

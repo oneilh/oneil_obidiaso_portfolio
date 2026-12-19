@@ -55,7 +55,10 @@ export function Lightbox({ images, currentIndex, isOpen, onClose, onChangeIndex 
   }, [isOpen]);
 
   // Swipe handlers using Framer Motion drag event
-  const handleDragEnd = (e: any, { offset, velocity }: any) => {
+  const handleDragEnd = (
+    _e: MouseEvent | TouchEvent | PointerEvent,
+    { offset, velocity }: { offset: { x: number }; velocity: { x: number } }
+  ) => {
     const swipe = offset.x;
     const swipeVelocity = velocity.x;
 
