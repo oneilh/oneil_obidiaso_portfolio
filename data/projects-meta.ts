@@ -25,16 +25,16 @@ export const flagshipProjects: ProjectMeta[] = [
     status: "Live",
     visibility: "Private Repo",
     description:
-      "A live queue platform for mobile gaming creators in Nigeria. Fans join a 1v1 or Squad Fill line for free, or pay in Naira to skip the line.",
+      "A live queue platform for mobile gaming creators in Nigeria. Fans join a 1v1 or Squad Fill line for free, with an optional Fast Pass (payments in test mode).",
     image: "/images/projects/ryvot/preview.png",
     liveUrl: "https://ryvot.app",
     tags: ["Next.js 16", "React 19", "TypeScript", "Prisma 7", "Neon Postgres", "Tailwind CSS"],
     details: {
       overview:
-        "Ryvot (The Line) lets mobile gaming creators run structured 1v1 and Squad Fill queues during livestreams. Fans can join for free as guests without mandatory sign-up, or purchase a Fast Pass in Naira to move up the queue.",
+        "Ryvot (The Line) lets mobile gaming creators run structured 1v1 and Squad Fill queues during livestreams. Fans can join for free as guests without mandatory sign-up, with an optional Fast Pass flow (payments in test mode).",
       features: [
         "1v1 and Squad Fill live queue modes for 9 mobile titles (CODM, PUBG Mobile, Free Fire, eFootball, etc.)",
-        "Free join + paid Fast Pass priority queue in Naira",
+        "Free queue join + optional Fast Pass flow (payments in test mode)",
         "Guest fan flow with optional login and secure Watch Live links",
         "Creator admin dashboard for payouts, KYC, and queue control",
       ],

@@ -1,6 +1,7 @@
 export interface Profile {
   name: string;
   role: string;
+  location: string;
   email: string;
   linkedin: string;
   github: string;
@@ -9,7 +10,8 @@ export interface Profile {
 
 export const profile: Profile = {
   name: "O'Neil Obidiaso",
-  role: "Frontend Engineer & Product Builder",
+  role: "Junior Frontend Engineer",
+  location: "Oldbury, West Midlands",
   email: "oneilhville@gmail.com",
   linkedin: "https://www.linkedin.com/in/o-neil-obidiaso-1172b5293",
   github: "https://github.com/oneilh",
@@ -32,23 +34,16 @@ export const coreStack = [
 export const timeline = [
   {
     title: "Cybite Academy",
-    role: "UI/UX & Frontend Tutor",
-    date: "2023 — Aug 2025",
+    role: "Co-founder & Frontend Tutor",
+    date: "Dec 2023 — Jul 2025",
     description:
-      "Taught UI/UX principles and frontend development, mentoring students through hands-on web projects.",
-  },
-  {
-    title: "Freelance Software Engineer",
-    role: "Independent",
-    date: "2024 — Present",
-    description:
-      "Built custom web applications and landing pages focused on clean UX and fast delivery.",
+      "Co-founded Cybite Academy and taught ~50 students HTML, CSS, JavaScript, React, and UI/UX fundamentals through hands-on projects.",
   },
   {
     title: "Middlesex University, London",
-    role: "BSc IT & Business Information Systems",
-    date: "Graduate",
+    role: "BSc IT & Business Information Systems · First Class Honours",
+    date: "2026",
     description:
-      "Focused on Business Intelligence, Strategic Information Systems, IT Deployment, and Technology Entrepreneurship.",
+      "Graduated with First Class Honours, focusing on Business Intelligence, Strategic Information Systems, IT Deployment, and Technology Entrepreneurship.",
   },
 ];

@@ -19,9 +19,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "O'Neil Obidiaso — Frontend Engineer & Product Builder",
+  title: "O'Neil Obidiaso — Junior Frontend Engineer",
   description:
-    "Portfolio of O'Neil Obidiaso. Building simple, fast, production web products like Ryvot and PocketPadi.",
+    "Portfolio of O'Neil Obidiaso, a Junior Frontend Engineer based in Oldbury, West Midlands building clean web apps with React, Next.js, and TypeScript.",
 };
 
 export default function RootLayout({

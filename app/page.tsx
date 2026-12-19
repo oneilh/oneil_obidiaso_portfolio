@@ -1,9 +1,9 @@
 import {
   FiArrowDown,
   FiArrowUpRight,
-  FiDownload,
   FiGithub,
   FiLinkedin,
+  FiMapPin,
 } from "react-icons/fi";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { EmailDropdown } from "@/components/EmailDropdown";
@@ -49,15 +49,15 @@ export default function Home() {
         {/* Hero */}
         <section className="max-w-2xl">
           <p className="text-xs font-mono uppercase tracking-widest text-accent mb-4">
-            {profile.role}
+            {profile.role} · {profile.location}
           </p>
           <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.08] text-foreground mb-5">
-            Simple, fast products built to be used.
+            Simple, fast web apps built with care.
           </h1>
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-8">
-            I&apos;m O&apos;Neil Obidiaso. I design and build full-stack web apps
-            with Next.js, TypeScript, and Postgres—from live creator queues to
-            shared finance tools.
+            I&apos;m O&apos;Neil Obidiaso, a junior frontend engineer building
+            clean, responsive interfaces and full-stack web apps with React,
+            Next.js, TypeScript, and Tailwind CSS.
           </p>
 
           <div className="flex flex-wrap items-center gap-3">
@@ -75,8 +75,8 @@ export default function Home() {
               rel="noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-border bg-card hover:bg-card-hover text-sm font-medium text-foreground transition-colors"
             >
-              <FiDownload className="w-4 h-4" aria-hidden="true" />
-              Resume
+              View CV
+              <FiArrowUpRight className="w-4 h-4" aria-hidden="true" />
             </a>
 
             <div className="flex items-center gap-1 ml-1">
@@ -113,10 +113,10 @@ export default function Home() {
         <section id="work" className="scroll-mt-24 space-y-6">
           <div className="flex items-baseline justify-between border-b border-border pb-3">
             <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-foreground">
-              Featured Products
+              Featured Projects
             </h2>
             <span className="text-xs font-mono text-muted-foreground">
-              Live in production
+              Live previews &amp; screenshots
             </span>
           </div>
 
@@ -193,16 +193,16 @@ export default function Home() {
                   About
                 </h2>
                 <p className="text-xs font-mono text-muted-foreground">
-                  {profile.name}
+                  {profile.name} · {profile.location}
                 </p>
               </div>
             </div>
 
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Frontend engineer with a product mindset. I&apos;ve taught UI/UX
-              and web development, shipped client work, and built full-stack
-              apps from idea to production. I care about clarity, speed, and
-              details users actually feel.
+              Junior frontend engineer based in {profile.location}. I co-founded
+              Cybite Academy—teaching ~50 students—and graduated with First
+              Class Honours in BSc IT &amp; Business Information Systems. I care
+              about clear UI, fast load times, and details users actually feel.
             </p>
 
             <div>
@@ -252,15 +252,21 @@ export default function Home() {
         {/* Contact */}
         <section
           id="contact"
-          className="scroll-mt-24 pt-12 border-t border-border flex flex-col sm:flex-row sm:items-center justify-between gap-6"
+          className="scroll-mt-24 pt-12 border-t border-border flex flex-col md:flex-row md:items-center justify-between gap-6"
         >
-          <div>
+          <div className="space-y-2">
             <h2 className="text-2xl font-bold tracking-tight text-foreground">
-              Let&apos;s work together.
+              Get in touch
             </h2>
-            <p className="text-sm text-muted-foreground mt-1">
-              Open to product engineering roles, freelance builds, and collaborations.
+            <p className="text-sm text-muted-foreground">
+              Open to junior frontend engineering roles in the UK.
             </p>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs font-mono text-muted-foreground pt-1">
+              <span className="inline-flex items-center gap-1.5">
+                <FiMapPin className="w-3.5 h-3.5" aria-hidden="true" />
+                {profile.location}
+              </span>
+            </div>
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
@@ -272,13 +278,22 @@ export default function Home() {
               showText={true}
             />
             <a
+              href={profile.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-border bg-card hover:bg-card-hover text-sm font-medium text-foreground transition-colors"
+            >
+              <FiLinkedin className="w-4 h-4" aria-hidden="true" />
+              LinkedIn
+            </a>
+            <a
               href={profile.resume}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-border bg-card hover:bg-card-hover text-sm font-medium text-foreground transition-colors"
             >
-              <FiDownload className="w-4 h-4" aria-hidden="true" />
-              Resume
+              View CV
+              <FiArrowUpRight className="w-4 h-4" aria-hidden="true" />
             </a>
           </div>
         </section>
