@@ -64,7 +64,7 @@ export const flagshipProjects: ProjectMeta[] = [
     tags: ["Next.js 16", "React 19", "TypeScript", "Neon Auth", "Prisma 7", "Tailwind CSS"],
     details: {
       overview:
-        "PocketPadi acts like a shared notebook beside a jar of money. Two people—a manager and a member—track what goes into named pots like Rent or Stock, with every member entry requiring manager approval before affecting balances.",
+        "PocketPadi is like a shared notebook beside a jar of money. Two people (a manager and a member) track what goes into named pots like Rent or Stock, and every member entry needs manager approval before it counts toward the balance.",
       features: [
         "Two-seat pockets (Manager & Member) joined via a short shareable key",
         "Named pots with optional savings targets, counts, and holder notes",

@@ -35,15 +35,15 @@ export const timeline = [
   {
     title: "Cybite Academy",
     role: "Co-founder & Frontend Tutor",
-    date: "Dec 2023 — Jul 2025",
+    date: "Dec 2023 - Jul 2025",
     description:
-      "Co-founded Cybite Academy and taught ~50 students HTML, CSS, JavaScript, React, and UI/UX fundamentals through hands-on projects.",
+      "Co-founded Cybite Academy and taught around 50 students HTML, CSS, JavaScript, React, and UI/UX basics through practical projects.",
   },
   {
     title: "Middlesex University, London",
     role: "BSc IT & Business Information Systems · First Class Honours",
     date: "2026",
     description:
-      "Graduated with First Class Honours, focusing on Business Intelligence, Strategic Information Systems, IT Deployment, and Technology Entrepreneurship.",
+      "Graduated with First Class Honours. Focused on Business Intelligence, Strategic Information Systems, IT Deployment, and Technology Entrepreneurship.",
   },
 ];

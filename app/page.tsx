@@ -55,9 +55,9 @@ export default function Home() {
             Simple, fast web apps built with care.
           </h1>
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-8">
-            I&apos;m O&apos;Neil Obidiaso, a junior frontend engineer building
-            clean, responsive interfaces and full-stack web apps with React,
-            Next.js, TypeScript, and Tailwind CSS.
+            I&apos;m O&apos;Neil Obidiaso, a junior frontend engineer based in
+            Oldbury. I build clean, responsive web apps with React, Next.js,
+            TypeScript, and Tailwind CSS.
           </p>
 
           <div className="flex flex-wrap items-center gap-3">
@@ -199,10 +199,11 @@ export default function Home() {
             </div>
 
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Junior frontend engineer based in {profile.location}. I co-founded
-              Cybite Academy—teaching ~50 students—and graduated with First
-              Class Honours in BSc IT &amp; Business Information Systems. I care
-              about clear UI, fast load times, and details users actually feel.
+              I&apos;m a junior frontend engineer based in {profile.location}. I
+              co-founded Cybite Academy, where I taught around 50 students, and
+              graduated with First Class Honours in IT and Business Information
+              Systems. I focus on clean UI, fast performance, and building
+              things that are simple to use.
             </p>
 
             <div>
