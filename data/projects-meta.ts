@@ -43,6 +43,12 @@ export const flagshipProjects: ProjectMeta[] = [
         "Prisma 7 with Neon Serverless Postgres adapter",
         "Automated verification scripts for auth, queue scope, and URL integrity",
       ],
+      gallery: [
+        "/images/projects/ryvot/preview.png",
+        "/images/projects/ryvot/live.png",
+        "/images/projects/ryvot/queue.png",
+        "/images/projects/ryvot/host.png",
+      ],
     },
   },
   {
@@ -53,7 +59,7 @@ export const flagshipProjects: ProjectMeta[] = [
     visibility: "Private Repo",
     description:
       "A shared record for money kept with someone you trust. Track pots, savings targets, and manager-approved entries without touching bank funds.",
-    image: "/images/projects/pocketpadi/preview.png",
+    image: "/images/projects/pocketpadi/dashboard.png",
     liveUrl: "https://pocketpadi.vercel.app/start",
     tags: ["Next.js 16", "React 19", "TypeScript", "Neon Auth", "Prisma 7", "Tailwind CSS"],
     details: {
@@ -69,6 +75,13 @@ export const flagshipProjects: ProjectMeta[] = [
         "Built with Next.js 16, React 19, TypeScript, and Tailwind CSS v4",
         "Neon Postgres with Prisma 7 and Neon Auth (email/password + Google)",
         "40-second product walkthrough video rendered with HyperFrames",
+      ],
+      gallery: [
+        "/images/projects/pocketpadi/dashboard.png",
+        "/images/projects/pocketpadi/pots.png",
+        "/images/projects/pocketpadi/history.png",
+        "/images/projects/pocketpadi/pockets.png",
+        "/images/projects/pocketpadi/preview.png",
       ],
     },
   },

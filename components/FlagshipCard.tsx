@@ -37,6 +37,12 @@ export function FlagshipCard({ project }: FlagshipCardProps) {
               {project.status}
             </span>
           )}
+
+          {project.details?.gallery && project.details.gallery.length > 0 && (
+            <span className="absolute bottom-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-mono font-medium bg-background/90 backdrop-blur-sm border border-border text-foreground shadow-xs">
+              {project.details.gallery.length} screenshots
+            </span>
+          )}
         </div>
 
         {/* Content */}
@@ -82,7 +88,7 @@ export function FlagshipCard({ project }: FlagshipCardProps) {
               className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
             >
               <FiInfo className="w-3.5 h-3.5" aria-hidden="true" />
-              Overview
+              Screenshots &amp; Overview
             </button>
 
             {project.liveUrl && (
