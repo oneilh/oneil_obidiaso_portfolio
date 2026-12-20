@@ -25,7 +25,7 @@ export const flagshipProjects: ProjectMeta[] = [
     status: "Live",
     visibility: "Private Repo",
     description:
-      "A live queue platform for mobile gaming creators in Nigeria. Fans join a 1v1 or Squad Fill line for free, with an optional Fast Pass (payments in test mode).",
+      "A live queue platform for mobile gaming creators in Nigeria. Fans join a 1v1 or Squad Fill line for free, with optional Fast Pass priority (payments in test mode).",
     image: "/images/projects/ryvot/preview.png",
     liveUrl: "https://ryvot.app",
     tags: ["Next.js 16", "React 19", "TypeScript", "Prisma 7", "Neon Postgres", "Tailwind CSS"],
@@ -123,17 +123,17 @@ export const academicProjects: ProjectMeta[] = [
     id: "outsy",
     name: "Outsy",
     tagline: "BSc Capstone Project",
-    status: "Submitted MVP (Incomplete)",
+    status: "BSc Capstone Project",
     visibility: "Public",
     description:
-      "A curated outing discovery app designed to help users pick an outing spot in under 60 seconds. Submitted as an incomplete academic capstone.",
+      "A curated outing discovery app designed to help users pick an outing spot in under 60 seconds. Submitted as my BSc capstone MVP.",
     image: "https://github.com/oneilh/outsy--app1/raw/master/screenshots/image.png",
     githubUrl: "https://github.com/oneilh/outsy--app1",
     liveUrl: "https://outsy-app1.vercel.app",
     tags: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS v4", "School Project"],
     details: {
       overview:
-        "Outsy was built for my BSc IT & Business Information Systems capstone to reduce decision fatigue when choosing outing spots. While the submitted version is incomplete, it demonstrates the core discovery UI and mobile-first layout.",
+        "Outsy was built for my BSc IT & Business Information Systems capstone to reduce decision fatigue when choosing outing spots. The submitted MVP demonstrates the core discovery UI and mobile-first layout.",
       features: [
         "Curated outing discovery flow",
         "Progressive content disclosure for quick decisions",

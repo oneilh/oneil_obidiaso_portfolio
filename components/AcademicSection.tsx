@@ -18,10 +18,10 @@ export function AcademicSection({ projects }: AcademicSectionProps) {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-border">
         <div>
           <h2 className="text-lg font-bold tracking-tight text-foreground">
-            School &amp; Archived Work
+            University Projects
           </h2>
           <p className="text-sm text-muted-foreground mt-0.5">
-            University capstone (submitted incomplete MVP), coursework, and smaller public repos.
+            Capstone, coursework and smaller projects
           </p>
         </div>
 
