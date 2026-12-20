@@ -15,7 +15,7 @@ export const profile: Profile = {
   email: "oneilhville@gmail.com",
   linkedin: "https://www.linkedin.com/in/o-neil-obidiaso-1172b5293",
   github: "https://github.com/oneilh",
-  resume: "/resume.pdf",
+  resume: "https://drive.google.com/file/d/1_1gIWpCeQZarKfDPVXKKDrYFDuCK461J/view",
 };
 
 export const coreStack = [
